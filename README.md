@@ -18,7 +18,7 @@ VetPets API es una interfaz RESTful diseñada para digitalizar la gestión integ
 | Nombre | Rol | GitHub |
 |---|---|---|
 | Miguel agudelo | [Arquitecto de Software / Backend] | [agudelomiguel803-pixel](https://github.com/agudelomiguel803-pixel) |
-| Samuel moreno | [Desarrollador Backend / Database] | [12vasquezsamuel2006-byte · he/him](https://github.com/12vasquezsamuel2006-byte) |
+| | Samuel Moreno | [Desarrollador Backend / Database] | [SamuelMVzDev](https://github.com/SamuelMVzDev) | |
 | Brayan soto | [Desarrollador Backend / QA Tester] | [brafersoto-debug](https://github.com/brafersoto-debug) |
 | Miguel Lezcano | [Documentador / Analyst] | [lezcano030408-lab](https://github.com/lezcano030408-lab) |
 
